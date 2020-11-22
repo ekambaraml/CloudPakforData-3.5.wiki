@@ -1,0 +1,1 @@
+Deploying Cloud Pak for Data 3.5 on IBM Cloud Managed OpenShift Cluster 3.5
